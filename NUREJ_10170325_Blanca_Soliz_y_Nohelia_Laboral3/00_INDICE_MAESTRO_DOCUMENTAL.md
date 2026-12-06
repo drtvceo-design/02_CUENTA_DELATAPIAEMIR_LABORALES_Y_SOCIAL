@@ -1,0 +1,1 @@
+/Users/kuchimac/.gemini/antigravity/scratch/00_INDICES_RECOPILACION_DOCUMENTAL/NUREJ_10170325_Blanca_Soliz_y_Nohelia_Laboral3/00_INDICE_MAESTRO_DOCUMENTAL.md

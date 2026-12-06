@@ -1,0 +1,1 @@
+/Users/kuchimac/.gemini/antigravity/scratch/00_INDICES_RECOPILACION_DOCUMENTAL/NUREJ_10170328_Fernanda_Salazar_Laboral4/00_INDICE_MAESTRO_DOCUMENTAL.md

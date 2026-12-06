@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Memorial Integral Juzgado 3 Trabajo Sucre - NUREJ 10209417 (Carla Valeria Loayza Reyes Ortiz)</title>
+  <style>
+    @page {
+      size: 210mm 297mm;
+      margin-top: 46mm;
+      margin-bottom: 30mm;
+      margin-left: 30mm;
+      margin-right: 30mm;
+      @top-center {
+        content: "NUREJ: 10209417  |  CAUSA: 47/2026  |  JUZGADO 3° DEL TRABAJO Y S.S. — SUCRE";
+        font-family: "Times New Roman", Times, Georgia, serif;
+        font-size: 9pt;
+        font-weight: bold;
+        color: #222222;
+        vertical-align: bottom;
+        border-bottom: 0.6pt solid #666666;
+        padding-bottom: 2mm;
+        margin-bottom: 3mm;
+        width: 100%;
+      }
+      @bottom-center {
+        content: counter(page);
+        font-family: "Times New Roman", Times, Georgia, serif;
+        font-size: 11pt;
+        font-weight: normal;
+        color: #000000;
+        vertical-align: top;
+        border-top: 0.6pt solid #999999;
+        padding-top: 2.5mm;
+        margin-top: 2mm;
+        width: 100%;
+      }
+    }
+
+    @page :first {
+      margin-top: 50mm;
+      margin-bottom: 30mm;
+      margin-left: 30mm;
+      margin-right: 30mm;
+      @top-center {
+        content: none;
+      }
+      @bottom-center {
+        content: counter(page);
+        font-family: "Times New Roman", Times, Georgia, serif;
+        font-size: 11pt;
+        font-weight: normal;
+        color: #000000;
+        vertical-align: top;
+        border-top: 0.6pt solid #999999;
+        padding-top: 2.5mm;
+        margin-top: 2mm;
+        width: 100%;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Times New Roman", Times, Georgia, serif;
+      font-size: 12.5pt;
+      line-height: 1.40;
+      color: #000000;
+      background: #FFFFFF;
+      text-align: justify;
+      orphans: 3;
+      widows: 3;
+    }
+
+    p {
+      margin: 0 0 8.5pt 0;
+    }
+
+    .linea-superior-p1 {
+      border-top: 0.75pt solid #555555;
+      margin: 0 0 10pt 0;
+    }
+
+    .destinatario {
+      font-size: 13pt;
+      font-weight: bold;
+      text-transform: uppercase;
+      text-align: left;
+      margin: 0 0 10pt 0;
+      line-height: 1.34;
+      page-break-after: avoid;
+    }
+
+    .recuadro-nurej {
+      border: 1.2pt solid #222222;
+      background-color: #F2F2F2;
+      padding: 6pt 14pt;
+      margin: 0 auto 10pt auto;
+      width: 66%;
+      text-align: center;
+      font-size: 15pt;
+      font-weight: bold;
+      letter-spacing: 0.5pt;
+      page-break-inside: avoid;
+    }
+
+    .ficha-cabecera {
+      font-size: 11.8pt;
+      line-height: 1.35;
+      margin: 0 0 11pt 0;
+      padding: 6pt 9pt;
+      background-color: #FAFAFA;
+      border-left: 2.2pt solid #333333;
+      page-break-inside: avoid;
+    }
+
+    .ficha-cabecera p {
+      margin: 0 0 3pt 0;
+    }
+
+    .ficha-cabecera p:last-child {
+      margin-bottom: 0;
+    }
+
+    .bloque-suma {
+      border-top: 1pt solid #222222;
+      border-bottom: 1pt solid #222222;
+      background-color: #F4F4F4;
+      padding: 8pt 11pt;
+      margin: 10pt 0 13pt 0;
+    }
+
+    .titulo-suma {
+      font-size: 12.5pt;
+      font-weight: bold;
+      text-transform: uppercase;
+      margin: 0 0 6pt 0;
+      text-align: left;
+    }
+
+    .lista-suma {
+      margin: 0;
+      padding-left: 18pt;
+    }
+
+    .lista-suma li {
+      margin-bottom: 5pt;
+      font-size: 12pt;
+      line-height: 1.34;
+      font-weight: bold;
+    }
+
+    .titulo-bloque {
+      border-top: 0.9pt solid #000000;
+      border-bottom: 0.9pt solid #000000;
+      background-color: #ECECEC;
+      padding: 4.5pt 8pt;
+      margin: 15pt 0 9pt 0;
+      font-size: 12.5pt;
+      font-weight: bold;
+      text-transform: uppercase;
+      text-align: left;
+      color: #000000;
+      page-break-inside: avoid;
+      break-inside: avoid;
+      page-break-after: avoid;
+      break-after: avoid;
+    }
+
+    .subtitulo-apartado {
+      font-size: 12.5pt;
+      font-weight: bold;
+      margin: 9pt 0 4pt 0;
+      text-align: left;
+      page-break-after: avoid;
+      break-after: avoid;
+    }
+
+    .lista-exordio {
+      margin: 6pt 0 10pt 0;
+      padding-left: 18pt;
+    }
+
+    .lista-exordio > li {
+      margin-bottom: 8pt;
+    }
+
+    .lista-cuerpo {
+      margin: 5pt 0 9pt 0;
+      padding-left: 18pt;
+    }
+
+    .lista-cuerpo > li {
+      margin-bottom: 6pt;
+    }
+
+    .cita-normativa {
+      border-left: 2.2pt solid #444444;
+      background-color: #F7F7F7;
+      padding: 5pt 10pt;
+      margin: 6pt 0 8pt 10pt;
+      font-size: 12pt;
+    }
+
+    .petitorio-punto {
+      margin: 0 0 8.5pt 0;
+    }
+
+    .otrosi-bloque {
+      margin: 0 0 9pt 0;
+    }
+
+    .bloque-cierre-firmas {
+      margin-top: 22pt;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .linea-firma {
+      margin-top: 38pt;
+      margin-bottom: 10pt;
+      border-top: 0.8pt solid #222222;
+      padding-top: 4pt;
+      width: 78%;
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center;
+      font-size: 11.2pt;
+      line-height: 1.32;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- PÁGINA 1: Margen superior totalmente blanco de 5,0 cm (@page :first margin-top: 50mm) para código de barras SIREJ -->
+  <div class="linea-superior-p1"></div>
+
+  <div class="destinatario">
+    SEÑORA JUEZA DEL JUZGADO DE PARTIDO TERCERO DEL TRABAJO Y SEGURIDAD SOCIAL, ADMINISTRATIVO, COACTIVO FISCAL Y TRIBUTARIO DE LA CAPITAL (SUCRE – BOLIVIA).—
+  </div>
+
+  <div class="recuadro-nurej">
+    NUREJ: 10209417
+  </div>
+
+  <div class="ficha-cabecera">
+    <p><strong>PROCESO:</strong> Ordinario Social por Pago de Beneficios Sociales.</p>
+    <p><strong>CAUSA:</strong> N° 47/2026 &nbsp;|&nbsp; <strong>NUREJ OFICIAL:</strong> 10209417.</p>
+    <p><strong>DEMANDANTE:</strong> Carla Valeria Loayza Reyes Ortiz (C.I. N° 5495958).</p>
+    <p><strong>SOCIEDAD DEMANDADA QUE SE APERSONA:</strong> VASER LIPO CENTER S.R.L. (Matrícula SEPREC y NIT N° 183728027 — Vigente al 31/05/2027).</p>
+    <p><strong>TERCEROS RECURRENTES POR DERECHO PROPIO:</strong> Dr. Ignacio Pastor Tapia Vargas (C.I. N° 1115682 CH.) y Dr. Julio César Saavedra Gonzales (RPA N° 5571820JCSG).</p>
+  </div>
+
+  <!-- SUMA CONCISA, TÉCNICA, JURÍDICA Y SIMÉTRICA (1 AL 6) -->
+  <div class="bloque-suma">
+    <div class="titulo-suma">SUMA (ARTÍCULOS 69 Y 110 NUM. 5 DE LA LEY N° 439; ARTÍCULO 252 DEL CPT):</div>
+    <ol class="lista-suma">
+      <li>APERSONAMIENTO INSTITUCIONAL DE «VASER LIPO CENTER S.R.L.» EN CUALQUIER ESTADO DE LA CAUSA Y OPOSICIÓN A LA ATRIBUCIÓN FORZADA DE REPRESENTACIÓN LEGAL (ARTS. 110 Y 120 IN FINE CPT; ARTS. 29 NUM. 5, 133 Y 195 C.COM.; ARTS. 14.IV Y 122 CPE).</li>
+      <li>SANEAMIENTO PROCESAL DE OFICIO DE RESOLUCIONES SIN NUMERACIÓN Y DECRETOS TRUNCADOS, Y FRANQUEO DE CERTIFICACIÓN DEL LIBRO DE TOMAS DE RAZÓN (ART. 17.I, 94.I Y 95 LEY N° 025; ARTS. 105, 106.I Y 213 LEY N° 439; SCP 0018/2018-S4).</li>
+      <li>VALORACIÓN DE CONFESIÓN JUDICIAL PLENA SOBRE IMPEDIMENTO POR FUERZA MAYOR ANTE APREMIOS CONEXOS E IMPROCEDENCIA DE CONFESIÓN PRESUNTA (ARTS. 113.I, 150 NUM. 4, 157.III Y 159.I LEY N° 439; ART. 119.I CPE).</li>
+      <li>PRONUNCIAMIENTO POR VENCIMIENTO DE PLAZOS DEL MEMORIAL DE 17/11/2026 (SIREJ N° 18563088), REVOCATORIA DE MULTA PECUNIARIA E INEXIGIBILIDAD POR FALTA DE EJECUTORIA (ARTS. 216, 226.III, 254 Y 398 LEY N° 439; ARTS. 8.1 Y 33 LEY N° 387).</li>
+      <li>ACUMULACIÓN DE APELACIONES EN EL EFECTO DEVOLUTIVO INMEDIATO Y CUMPLIMIENTO EN 24 HORAS DE LA REMISIÓN DE COMPULSA ORDENADA EL 10/11/2026 (ART. 130 CPT; ARTS. 259 NUM. 2, 260.I-II, 279, 281.I Y 322 LEY N° 439).</li>
+      <li>SUSTANCIACIÓN Y TRASLADO DE EXCEPCIONES PERENTORIAS, ENTREGA DE OFICIOS PROBATORIOS Y RECURSOS SUBSIDIARIOS DE LEY (ARTS. 127 INC. B Y 133 CPT; ART. 180.I CPE; ARTS. 253, 254.V Y 279 LEY N° 439).— OTROSÍES.—</li>
+    </ol>
+  </div>
+
+  <!-- EXORDIO LIMPIO, CLARO, TÉCNICO Y CONCISO (EMPRESARIAL / PERSONAL / PROFESIONAL-CONSORCIAL) -->
+  <div class="titulo-bloque">
+    EXORDIO DIFERENCIADO DE COMPARECENCIA Y LEGITIMACIÓN PROCESAL (ART. 110 NUMS. 2 AL 4 LEY N° 439; ARTS. 110, 117 Y 120 CPT).—
+  </div>
+
+  <ol class="lista-exordio">
+    <li>
+      <strong>POR LA SOCIEDAD COMERCIAL DEMANDADA («VASER LIPO CENTER S.R.L.»):</strong> <strong>MARVIN GILMAR MEDRANO CHAMOSO</strong>, de nacionalidad boliviana, mayor de edad, soltero, Administrador de Empresas, hábil por derecho, titular de la Cédula de Identidad N° 12740296, con domicilio real en Avenida Japón S/N, Zona San Cristóbal de esta ciudad de Sucre; compareciendo en nombre y representación legal exclusiva de la sociedad comercial <strong>VASER LIPO CENTER S.R.L.</strong>, constituida mediante Escritura Pública N° 0653/2011 de 13 de abril de 2011 (modificada por Escrituras Públicas N° 1324/2011 de 22 de agosto de 2011 y N° 280/2019 de 23 de mayo de 2019), inscrita en el Servicio Plurinacional de Registro de Comercio (SEPREC) con Matrícula de Comercio y Número de Identificación Tributaria (NIT) N° 183728027 (estado vigente hasta el 31 de mayo de 2027) y domicilio legal estatutario en Avenida Colón N° 526, Edificio Vaser Lipo Center, Zona Central de Sucre; acreditando personería legal suficiente mediante el Certificado Oficial de Actualización de Matrícula SEPREC N° 1176350/2026 de 22 de septiembre de 2026 (Trámite N° 222854/2026, Código QR GX5X12Y891) y el Testimonio de Escritura Pública de Poder General N° 224/2026 de 08 de septiembre de 2026 otorgado ante la Notaría de Fe Pública N° 11 de Sucre (Código DIRNOPLU F37moRvsfJC2, Cláusulas 1.4, 1.9, 1.12 y 6.1 a 6.3), en sucesión registral al anterior administrador Lic. Rolando Germán Tapia Vargas (Poder N° 149/2019 y Certificado SEPREC N° 1063112/2026, Código QR P06LR4CPOY).
+    </li>
+    <li>
+      <strong>POR DERECHO PROPIO Y CON RESERVA DE VELO SOCIETARIO (SOCIO CUOTISTA NO ADMINISTRADOR):</strong> <strong>DR. IGNACIO PASTOR TAPIA VARGAS</strong>, de nacionalidad boliviana, mayor de edad, divorciado, Médico Cirujano Plástico con Matrícula Profesional N° T-677, hábil por derecho, titular de la Cédula de Identidad N° 1115682 CH. (vinculada a Ciudadanía Digital bajo la Ley N° 1080), con domicilio real en Condominio Bancario Lote A-4, Casa N° 103, Zona Bajo Tucsupaya de esta ciudad de Sucre; compareciendo de manera estrictamente separada y por agravio directo propio al amparo del Artículo 251 de la Ley N° 439 y del Artículo 195 del Código de Comercio, única y exclusivamente como socio cuotista no administrador afectado en sus cuentas personales, sin asumir ni convalidar representación patronal societaria.
+    </li>
+    <li>
+      <strong>POR PATROCINIO LETRADO, CONSORCIO TÉCNICO-LEGAL Y RECURSO PERSONAL PROPIO:</strong> <strong>DR. JULIO CÉSAR SAAVEDRA GONZALES</strong>, de nacionalidad boliviana, mayor de edad, Abogado en ejercicio libre, hábil por derecho, titular de la Cédula de Identidad N° 5571820 y Matrícula Oficial del Registro Público de la Abogacía (RPA) N° 5571820JCSG (Estado Oficial: HABILITADO, ICACH N° 4582), con estudio jurídico en Avenida Colón N° 526, Planta Baja, Oficina N° 1 de esta ciudad de Sucre; concurriendo como Abogado Patrocinante de los comparecientes, Presidente del Consorcio Legal y Auditor («ELEUSIS ÍCONO» EP N° 116/2026 QR 901A4BUK1U y «PANACEA ÍCONO» EP N° 117/2026 QR 7UX1K2IF0A), y recurrente por derecho propio conforme al Artículo 251 de la Ley N° 439 y los Artículos 4 numeral 1, 8 numeral 1 y 33 de la Ley N° 387 frente a la multa personal dispuesta en el Punto SEXTO del Auto N° 639.
+    </li>
+  </ol>
+
+  <p>
+    Dentro del proceso ordinario social seguido por <strong>Carla Valeria Loayza Reyes Ortiz</strong> signado con el <strong>NUREJ: 10209417 (Causa N° 47/2026)</strong>, ante su Autoridad con todo respeto comparecemos, exponemos en estricto orden simétrico y solicitamos:
+  </p>
+
+  <!-- CAPÍTULO I -->
+  <div class="titulo-bloque">
+    CAPÍTULO I (CORRESPONDIENTE AL NUMERAL 1 DE LA SUMA): APERSONAMIENTO IRRENUNCIABLE DE «VASER LIPO CENTER S.R.L.» (ARTS. 110 Y 120 IN FINE CPT) Y DESMONTAJE JURÍDICO DE LA CONSTRUCCIÓN FORZADA DE REPRESENTANTE LEGAL.—
+  </div>
+
+  <p>
+    En el presente proceso se ha configurado una contradicción procesal y registral insostenible destinada a construir de manera forzada un representante legal aparente sobre la persona natural de un socio cuotista, impidiendo al mismo tiempo la defensa legítima de la sociedad empleadora legalmente inscrita.
+  </p>
+  <p>
+    En primer término, la propia <strong>Carátula Oficial del Cuerpo 1ro de este expediente (NUREJ N° 10209417, Causa 47/2026)</strong> consigna expresamente como parte demandada a <em>«CLINICA VASER LIPO / REP. LEGAL: IGNACIO PASTOR TAPIA VARGAS»</em>. Cuando se opuso oportunamente la Excepción Previa de Impersonería acompañando de <strong>fs. 25 a 32</strong> el Certificado SEPREC (fs. 28), el Testimonio de Poder N° 149/2019 (fs. 25–27 y 29–31) y el Certificado de Estructura Orgánica (fs. 32) que acreditan que el Dr. Ignacio Pastor Tapia Vargas cesó en la administración societaria en abril de 2019, el Auto sin número de 26 de agosto de 2026 desestimó la excepción afirmando que aquel habría sido demandado a título personal y difirió el examen de la legitimación pasiva a la resolución de fondo (Considerando III.2, pág. 3). Sin embargo, en el posterior <strong>Auto sin número de 28 de octubre de 2026 (págs. 2 a 4)</strong>, su propia Autoridad certificó cuatro veces que la litis recae <em>«SOBRE LA REPRESENTACIÓN LEGAL DE VASER LIPO CENTER S.R.L.»</em> (Considerando IV y Numeral 3), calificándola expresamente como <em>«la sociedad demandada»</em> y señalando en su Considerando VI que <em>«la acreditación de representación suficiente será exigible cuando se pretenda realizar actos procesales en nombre de la sociedad demandada»</em>; extremo igualmente confesado por la actora en la página 1, párrafo segundo de su memorial de 09 de noviembre de 2026 (Cargo SIREJ N° 18529351, Art. 157.III CPC), donde reconoció la existencia diferenciada de <em>«la persona jurídica de su clínica y su representante legal»</em>.
+  </p>
+  <p>
+    Pese a esa exigencia judicial expresa, cuando compareció formalmente el único Representante Legal vigente de <strong>VASER LIPO CENTER S.R.L.</strong>, Lic. Marvin Gilmar Medrano Chamoso, su despacho dictó el proveído de <strong>4 de noviembre de 2026</strong> declarando de plano y sin motivación que <em>«el Sr. Marvin Gilmar Medrano Chamoso, no es parte del presente proceso»</em> (fórmula idéntica en fecha y redacción a la emitida ese mismo día en el expediente paralelo NUREJ 10172236). Dicha exclusión infringe de manera directa dos normas especiales imperativas del <strong>Código Procesal del Trabajo (Decreto Ley N° 16896)</strong>:
+  </p>
+  <div class="cita-normativa">
+    <strong>Artículo 110 del CPT:</strong> <em>«Toda empresa tendrá un representante legal. Las personas jurídicas comparecerán en juicio por medio de él, apoderados generales, especiales o convencionales, según el caso.»</em><br>
+    <strong>Artículo 120 <em>in fine</em> del CPT:</strong> <em>«No obstante el empleador o su representante legal podrá, en cualquier momento apersonarse en el proceso y continuar la gestión.»</em>
+  </div>
+  <p>
+    En el ordenamiento jurídico boliviano no existe la representación legal vitalicia, tácita ni impuesta por la fuerza contra la voluntad social y contra la fe pública registral (<strong>Artículos 14 Parágrafo IV, 52 Parágrafo III y 122 de la Constitución Política del Estado; Artículos 27, 29 numeral 5, 31, 133, 173, 195 y 204 del Código de Comercio; Ley N° 1398 del SEPREC y Artículo 827 numeral 2 del Código Civil</strong>). La cadena notarial y registral acompañada demuestra sin fisuras que el antiguo Poder N° 674/2011 quedó extinguido por el Poder N° 149/2019 de 24/04/2019, la Revocatoria Notarial N° 173/2022 de 15/06/2022 y la Revocatoria Total e institución de nuevo mandato contenida en el Testimonio N° 224/2026 de 08/09/2026 (QR F37moRvsfJC2) inscrito en el Certificado SEPREC N° 1176350/2026 (QR GX5X12Y891). Conforme determinaron tanto el <strong>Auto Supremo N° 327 de 14 de junio de 2019</strong> (citado en la página 2 del propio Auto de 26/08/2026) como el <strong>Auto de Vista Firme N° 131/2026 de 02 de septiembre de 2026</strong> dictado por la Sala Social y Administrativa de Chuquisaca (NUREJ 10140091, fs. 327–330, ratificado por Auto N° 251/2026), la falta de legitimación pasiva no precluye ni se convalida, las obligaciones sociales atañen exclusivamente al patrimonio de <strong>VASER LIPO CENTER S.R.L.</strong> (Art. 195 C.Com.) y resulta ilegal desconocer al representante inscrito en el SEPREC para perseguir el patrimonio o la libertad de un socio cuotista.
+  </p>
+
+  <!-- CAPÍTULO II -->
+  <div class="titulo-bloque">
+    CAPÍTULO II (CORRESPONDIENTE AL NUMERAL 2 DE LA SUMA): SANEAMIENTO DE OFICIO FRENTE A CUATRO AUTOS EN BLANCO, SIETE ACTUADOS TRUNCADOS A «NUREJ: 10», PLANTILLAS ARMADAS Y NEGATIVA DE CERTIFICAR EL LIBRO DE TOMAS DE RAZÓN.—
+  </div>
+
+  <p>
+    Por mandato del <strong>Artículo 17 Parágrafo I de la Ley N° 025 del Órgano Judicial</strong> y de los <strong>Artículos 105, 106 Parágrafo I y 213 de la Ley N° 439</strong>, toda autoridad judicial tiene el deber inexcusable de revisar y sanear de oficio la regularidad formal de sus actuaciones. De la compulsa objetiva del cuaderno procesal se verifican tres grupos de vicios materiales que afectan directamente la seguridad jurídica, la trazabilidad informática en el sistema SIREJ y el derecho de impugnación (Art. 115.II y Art. 180.II CPE):
+  </p>
+  <ol class="lista-cuerpo">
+    <li>
+      <strong>Emisión sistemática de cuatro (4) Autos Interlocutorios con numeración en blanco:</strong> Cursan en obrados sin número correlativo de registro el <em>Auto N° /2026 de 26 de agosto de 2026</em> que resolvió las excepciones previas (3 págs.), el <em>Auto N° /2026 de 26 de agosto de 2026</em> de relación procesal (1 pág.), el <em>Auto N° [en blanco] de 28 de octubre de 2026</em> (4 págs.) y el <em>Auto N° [en blanco] de 10 de noviembre de 2026</em> (2 págs.). El perjuicio procesal concreto (<em>pas de nullité sans grief</em>, Art. 105.II CPC) quedó demostrado en los propios memoriales de la parte actora de 26 de octubre de 2026 (pág. 3) y de 6 de noviembre de 2026 (pág. 3, párr. 5), donde su patrocinante solicitó rechazar nuestros recursos alegando precisamente que <em>«no se pueden identificar qué resoluciones se han impugnado»</em> a raíz de la ausencia de numeración generada por el juzgado.
+    </li>
+    <li>
+      <strong>Siete (7) actuaciones con encabezado mutilado a «NUREJ: 10» y superposición de borradores:</strong> Fueron emitidos truncando el código único del proceso a <code>NUREJ: 10</code> con el campo <code>CAUSA</code> totalmente en blanco los proveídos de 20/08/2026, 10/09/2026 (el cual rechazó una impugnación invocando una fecha futura materialmente imposible: <em>«el auto objeto del recurso es del 26/09/2026 con el que se notificó el 27/08/2026»</em>), 14/09/2026 (con juzgado y NUREJ en blanco), 03/11/2026, 04/11/2026, 06/11/2026 y las cuatro páginas íntegras del reciente <strong>Auto N° 638 de 13 de noviembre de 2026</strong>. A ello se suma el empleo de plantillas preelaboradas ajenas a las constancias reales del proceso: el Considerando II del Auto s/n de 28/10/2026 (pág. 2) afirmó que <em>«no corresponde dejar sin efecto las declaraciones recibidas»</em> en la audiencia testifical del 15/10/2026, cuando la propia demandante confesó en su memorial de 06/11/2026 (pág. 2 y Petitorio 1) que dicha testifical <em>«nunca se llevó adelante, haciendo alusión a inexistentes»</em>; el borrador del párrafo <em>VISTOS</em> de ese mismo Auto de 28/10/2026 apareció superpuesto en el archivo digital SIREJ N° 18343168 del expediente NUREJ 10172236; y en la página 2 del Auto N° 639 quedó cortado el vocablo <em>«no»</em> fuera del margen y se duplicó la numeración resolutiva consignando dos veces el ordinal <code>QUINTO</code> después del <code>SEXTO</code>.
+    </li>
+    <li>
+      <strong>Aplicación errónea del Artículo 128 de la Ley N° 025 para negar la certificación del Libro de Tomas de Razón (Punto CUARTO del Auto N° 639):</strong> Mientras el Considerando II del Auto N° 639 sostiene que los autos sin número estarían registrados en el Libro de Tomas de Razón, su Punto CUARTO rechaza franquear certificación de dicho asiento invocando el Art. 128 de la Ley N° 025. Conforme establecieron con carácter vinculante (Art. 203 CPE) las <strong>Sentencias Constitucionales Plurinacionales 0018/2018-S4 de 28 de febrero de 2018 y 0300/2020-S4</strong>, el Artículo 128 Parágrafo II de la Ley N° 025 únicamente prohíbe al juez decretar de oficio «informes» secretariales dilatorios, pero jamás faculta a negar las <strong>Certificaciones</strong> pedidas por las partes en ejercicio de los Artículos 24 y 115.II de la CPE y los Artículos 94 Parágrafo I y 95 de la Ley N° 025.
+    </li>
+  </ol>
+
+  <!-- CAPÍTULO III -->
+  <div class="titulo-bloque">
+    CAPÍTULO III (CORRESPONDIENTE AL NUMERAL 3 DE LA SUMA): CONEXIDAD Y CONFESIÓN JUDICIAL PLENA SOBRE LA TRAMPA PROCESAL DEL 15 Y 16 DE OCTUBRE DE 2026 CON DOS MANDAMIENTOS DE APREMIO EN LOS CASOS SARAH LOAYZA (NUREJ 10169733) Y PEDRO CHÁVEZ (NUREJ 10172236 / 10172230).—
+  </div>
+
+  <p>
+    En resguardo de la verdad material (<strong>Artículo 180 Parágrafo I de la CPE y Artículos 145 y 150 numeral 4 de la Ley N° 439</strong>), dejamos acreditada con prueba trasladada y confesión judicial expresa la razón objetiva por la cual las actuaciones de los procesos paralelos de este mismo despacho —<strong>Sarah Irma Loayza Rojas (NUREJ 10169733)</strong> y <strong>Pedro Luis Chávez Romero (NUREJ 10172236, clonado a NUREJ 10172230)</strong>— guardan incidencia directa e inescindible sobre las diligencias del 15 y 16 de octubre de 2026 en la presente causa.
+  </p>
+  <p>
+    Consta en el propio Considerando I del Auto de 28/10/2026 que el <strong>15 de septiembre de 2026 (Cargo SIREJ N° 18297950)</strong> —con treinta (30) días de anticipación— se solicitó formalmente conexión virtual mediante plataforma Zoom para las audiencias del jueves 15/10/2026 y la inspección del viernes 16/10/2026, acreditando tanto las secuelas médicas post-reclusión derivadas de los 22 días de detención ilegítima en el Penal de San Roque (censurada por la Resolución Constitucional N° 36/2026 y el Auto de Vista Firme N° 131/2026) como el riesgo cierto contra la libertad física. Dicha petición fue silenciada durante un mes entero para compeler a la asistencia presencial, y <strong>exactamente el mismo viernes 16 de octubre de 2026</strong> (día de la inspección ocular en Avenida Colón N° 526, donde además se omitió registrar el Certificado SEPREC QR GX5X12Y891 expuesto en la pared), su despacho libró dos (2) órdenes de apremio en autos con numeración en blanco contra el socio cuotista: la primera en el caso <strong>Sarah Irma Loayza Rojas (NUREJ 10169733, Causa 63/2024)</strong> por Bs. 545.156,63; y la segunda en el caso <strong>Pedro Luis Chávez Romero (NUREJ 10172236, Causa 83/2024)</strong>, en el cual ese mismo viernes 16/10/2026 se dictó un primer Auto (N° 573, fs. 159) prohibiendo ejecutar contra terceros ajenos a la obligación y simultáneamente se alteró el registro a <strong>NUREJ 10172230</strong> en un Auto en blanco ordenando Mandamiento de Apremio por Bs. 253.564,14.
+  </p>
+  <p>
+    Ambos hechos cuentan hoy con valor de <strong>Confesión Judicial Plena e Irrevocable (Artículo 157 Parágrafo III de la Ley N° 439 y Artículo 1321 del Código Civil)</strong>: primero, por el registro institucional asentado en el Considerando V y Numeral 6 del propio Auto de 28/10/2026 (que cita textualmente los códigos <code>NUREJ 10172230 y 10169733</code>); y segundo, por la confesión espontánea de la demandante Carla Valeria Loayza Reyes Ortiz en la página 2, párrafo sexto de su memorial de 06 de noviembre de 2026, al admitir que <em>«el demandado ya tenía órdenes de aprehensión activas mucho antes al presente proceso, razón por la que el mismo pide se lleven adelante audiencias virtuales»</em>. Acreditado así el impedimento por fuerza mayor en resguardo del derecho primario a la libertad y a la vida (<strong>Artículo 119 Parágrafo I de la CPE, Artículo 113 Parágrafo I de la Ley N° 439 y SCP 0130/2014-S2</strong>), resulta nula e improcedente cualquier presunción de confesión provocada, máxime cuando conforme al <strong>Artículo 159 Parágrafo I de la Ley N° 439</strong> un socio cuotista sin mandato carece de capacidad jurídica para confesar u obligar a una persona jurídica.
+  </p>
+
+  <!-- CAPÍTULO IV -->
+  <div class="titulo-bloque">
+    CAPÍTULO IV (CORRESPONDIENTE AL NUMERAL 4 DE LA SUMA): PLAZOS VENCIDOS DEL MEMORIAL DE 17/11/2026 (SIREJ N° 18563088), NULIDAD POR TRIPLE CONTRADICCIÓN DE LA MULTA DE BS. 1.000 E INEXIGIBILIDAD POR FALTA DE EJECUTORIA.—
+  </div>
+
+  <p>
+    Notificados los Autos N° 638 y N° 639 el lunes 16 de noviembre de 2026 a horas 14:54, el martes <strong>17 de noviembre de 2026 a horas 10:00:18</strong> ingresamos dentro de término legal el memorial con <strong>Cargo SIREJ N° 18563088</strong> planteando dentro de las 24 horas <em>Explicación, Complementación y Enmienda</em> (Art. 226.III CPC) y dentro de los 3 días <em>Recurso de Reposición con Alternativa de Apelación</em> (Arts. 251, 253 y 254 CPC). Habiendo vencido tanto el término de 48 horas (Art. 212 y 226.III CPC) como el de 3 días (Art. 254.III-IV CPC) sin pronunciamiento, exigimos resolución expresa revocando la multa de Bs. 1.000 impuesta al abogado patrocinante en el <strong>Punto SEXTO del Auto N° 639</strong>.
+  </p>
+  <p>
+    Dicha sanción adolece de nulidad insalvable por triple autocontradicción e irretroactividad: <strong>1)</strong> setenta y dos horas antes, en el Considerando II del Auto s/n de 10 de noviembre de 2026, su misma Autoridad declaró que <em>«el ejercicio de los medios de impugnación constituye una garantía procesal, por lo que su utilización no puede considerarse, por sí sola, conducta sancionable»</em>; <strong>2)</strong> recién en el Punto SEXTO del Auto N° 638 de 13/11/2026 (notificado el 16/11/2026) se formuló por primera vez exhortación preventiva hacia el futuro, pese a lo cual en el Auto N° 639 de la misma fecha 13/11/2026 se sancionó retroactivamente el memorial presentado tres días antes, el 10/11/2026 (Cargo SIREJ N° 18533304), quebrantando los Artículos 115.II, 116.II y 123 de la CPE y la naturaleza exclusivamente coercitiva futura de las sanciones compulsivas (<strong>SC 1207/2003-R y SC 0451/2004-R</strong>); y <strong>3)</strong> dentro del mismo Auto N° 639 existe incongruencia interna manifiesta (<strong>SC 1365/2005-R, SCP 2221/2012 y SCP 0249/2014-S2</strong>), pues su Punto QUINTO admite y concede la apelación del memorial de 10/11/2026 y su Punto SEXTO multa al abogado por haber suscrito ese mismo recurso concedido, usurpando además la competencia ética exclusiva del Tribunal de Honor del Colegio de Abogados (<strong>Art. 122 CPE, Art. 343.III CPC y Arts. 8.1 y 33 de la Ley N° 387</strong>). En todo caso, al encontrarse oportunamente recurrido dicho Punto SEXTO, por mandato de los <strong>Artículos 216 y 398 de la Ley N° 439</strong> la multa carece de firmeza y ejecutoria, quedando legalmente suspendido el plazo de tres (3) días para su pago hasta resolución firme de alzada.
+  </p>
+
+  <!-- CAPÍTULO V -->
+  <div class="titulo-bloque">
+    CAPÍTULO V (CORRESPONDIENTE AL NUMERAL 5 DE LA SUMA): ACUMULACIÓN Y SUMA DE LAS SEIS (6) APELACIONES EN EL EFECTO DEVOLUTIVO INMEDIATO (ART. 130 CPT Y ART. 322 CPC) Y REMISIÓN EN 24 HORAS DE LA COMPULSA ORDENADA EL 10/11/2026.—
+  </div>
+
+  <p>
+    La reiterada concesión de nuestros recursos en el <strong>Efecto Diferido (Art. 260.III CPC)</strong> bloquea de facto el acceso a la Segunda Instancia al impedir la remisión de testimonio ante la Sala Social y Administrativa (Arts. 259 num. 3 y 264.I CPC). Hacemos notar que el <strong>Efecto Devolutivo (Art. 130 del CPT y Art. 259 numeral 2 de la Ley N° 439) TAMPOCO SUSPENDE NI DILATA EL PROCESO PRINCIPAL</strong>, pues el juzgado continúa tramitando la causa mientras eleva copias al superior; por ende, negar el efecto devolutivo carece de toda justificación de celeridad procesal y vulnera cuatro preceptos expresos:
+  </p>
+  <ol class="lista-cuerpo">
+    <li><strong>Especialidad excluyente del Artículo 130 del Código Procesal del Trabajo:</strong> El Artículo 252 del CPT solo habilita la supletoriedad civil cuando no exista norma laboral propia. Frente al auto que resuelve excepciones previas de impersonería, el <strong>Artículo 130 del CPT</strong> estatuye imperativamente: <em>«Contra el auto que los resuelva procederá el recurso de apelación <strong>sólo en el efecto devolutivo</strong>»</em> (tal como consta impreso en el casillero <code>APELACION DEVOLUTIVO</code> de la propia Carátula Oficial del expediente), siendo inaplicable el Art. 260.III.1 del CPC creado para la audiencia preliminar oral civil.</li>
+    <li><strong>Efecto Devolutivo obligatorio en Medidas Precautorias (Artículo 322 y Artículo 260 Parágrafo II de la Ley N° 439):</strong> El Punto SEGUNDO del Auto N° 639 de 13/11/2026 denegó expresamente el levantamiento de la retención bancaria ASFI sobre cuentas personales del socio cuotista; por mandato de los Artículos 322 y 260.II del CPC, toda denegatoria de levantamiento de medida cautelar se concede obligatoriamente en el <strong>Efecto Devolutivo Inmediato</strong>.</li>
+    <li><strong>Clausura definitiva de participación al Representante Legal inscrito en SEPREC (Arts. 260.I-II CPC y Art. 120 CPT):</strong> Excluir al apoderado legal vigente corta en forma definitiva el derecho de defensa de la persona jurídica demandada, impidiendo diferir dicho agravio hasta después de sentencia.</li>
+    <li><strong>Gravamen autónomo contra tercero profesional (Art. 260.II CPC):</strong> La multa personal impuesta a un abogado que no es parte de la relación laboral exige revisión inmediata en efecto devolutivo.</li>
+  </ol>
+
+  <p>
+    En consecuencia, solicitamos acumular, sumar y conceder unificadamente en el <strong>EFECTO DEVOLUTIVO INMEDIATO</strong> en un solo Testimonio íntegro las <strong>seis (6) apelaciones</strong> deducidas en autos: <strong>1ª)</strong> contra el Auto s/n de 26/08/2026 sobre excepción previa de impersonería y proveído de 10/09/2026 (Cargos SIREJ N° 18273036 y N° 18533304, Art. 130 CPT); <strong>2ª)</strong> contra el Auto s/n de 28/10/2026 sobre nulidad de diligencias del 15 y 16/10/2026 sin enlace Zoom bajo apremios conexos; <strong>3ª)</strong> contra el proveído de 03/11/2026 sobre restricción telemática y multa previa, cuya concesión expresa fue omitida en el Punto QUINTO del Auto N° 638 (Cargos SIREJ N° 18508545 y N° 18563088); <strong>4ª)</strong> contra el proveído de 04/11/2026 y Punto CUARTO del Auto N° 638 que excluyen al Representante Legal Lic. Marvin Gilmar Medrano Chamoso (Art. 120 CPT); <strong>5ª)</strong> contra el Punto SEGUNDO del Auto N° 639 que niega levantar la retención bancaria personal ASFI (Art. 322 CPC); y <strong>6ª)</strong> contra los Puntos CUARTO y SEXTO del Auto N° 639 y Punto SEGUNDO del Auto N° 638 recurridos el 17/11/2026 (Cargo SIREJ N° 18563088). Simultáneamente, exigimos que por Secretaría se ejecute en el término de <strong>veinticuatro (24) horas</strong> el mandato firme dictado por su propia Autoridad en la <strong>página 2 del Auto s/n de 10 de noviembre de 2026</strong>, elevando a la Sala Social y Administrativa el cuaderno de <strong>Recurso de Compulsa</strong> conforme a los Artículos 279 y 281 Parágrafos I y II de la Ley N° 439 y a la página 5 inciso d) del Auto de Vista Firme N° 131/2026.
+  </p>
+
+  <!-- CAPÍTULO VI -->
+  <div class="titulo-bloque">
+    CAPÍTULO VI (CORRESPONDIENTE AL NUMERAL 6 DE LA SUMA): SUSTANCIACIÓN DE LAS EXCEPCIONES PERENTORIAS DE 10/11/2026 ASUMIDAS POR «VASER LIPO CENTER S.R.L.», ENTREGA DE OFICIOS Y CANDADO RECURSIVO SUBSIDIARIO.—
+  </div>
+
+  <p>
+    Al amparo de los <strong>Artículos 120 <em>in fine</em>, 127 inciso b) y 133 del Código Procesal del Trabajo</strong>, la sociedad demandada <strong>VASER LIPO CENTER S.R.L.</strong>, mediante su Representante Legal Lic. Marvin Gilmar Medrano Chamoso, ratifica, asume orgánicamente y exige correr en traslado las cuatro (4) <strong>Excepciones y Defensas Perentorias Sustantivas</strong> opuestas en el memorial documentado de 10 de noviembre de 2026 (34 páginas), aún pendientes de decreto: <strong>a)</strong> <em>Cosa Juzgada Conexa y Refleja</em> emergente del Auto de Vista Firme N° 131/2026 (NUREJ 10140091), del Auto Supremo N° 327 de 14/06/2019 y de la Sentencia de Divorcio N° 32/2022 / Auto de Vista SFNA N° 51/2025 (NUREJ 10121458); <strong>b)</strong> <em>Preexistencia Societaria desde abril de 2011 (EP N° 653/2011) e Inoponibilidad Patrimonial sobre el 50% Ganancial</em> de la socia paritaria Dra. Claudia Daniela Drew Hurtado respecto a los inmuebles de Calle Bolívar N° 151 (EP N° 1.820/2012) y Avenida Colón N° 526 (EP N° 280/2019 y R.A. SEDES-CH N° 2/2025); <strong>c)</strong> <em>Excepción Perentoria de Pago Íntegro Documentado de Comisiones Quirúrgicas Civiles del 3%</em> (Art. 351 num. 1 y Art. 732 del Código Civil; Ley N° 3131 del Ejercicio Profesional Médico), respaldada en el Cuaderno de Pagos Operativos con firmas autógrafas y en el <strong>Acta de Declaración y Confesión Jurada prestada por la propia Carla Valeria Loayza Reyes Ortiz ante el Juzgado 4° del Trabajo (NUREJ 10110331)</strong>, donde confesó bajo juramento la inexistencia de médicos asalariados de planta y la vigencia de honorarios por cirugía; y <strong>d)</strong> <em>Inexistencia de Despido por Retiro Voluntario e Incompatibilidad Horaria en el servicio público SIMES / SEDES Chuquisaca</em>.
+  </p>
+  <p>
+    A tal fin, solicitamos disponer que Secretaría franquee y entregue en el día el <strong>Oficio al SIMES / SEDES Chuquisaca</strong> ya ordenado en el <em>Al Otrosí 2</em> del Decreto de 10/09/2026, junto con los oficios solicitados al <strong>Servicio de Impuestos Nacionales (SIN Distrital Chuquisaca, NIT 183728027)</strong>, al <strong>Juzgado 4° del Trabajo (NUREJ 10110331)</strong> y al <strong>Juzgado Público de Familia 3° (NUREJ 10121458)</strong>. Finalmente, bajo el principio de eventualidad procesal (Art. 1 num. 14 de la Ley N° 439), para el caso negado de desestimación o nueva concesión en efecto diferido, dejamos interpuesto en subsidio <strong>Recurso de Reposición bajo Alternativa de Apelación en Efecto Devolutivo Inmediato (Arts. 253, 254.V y 260.II CPC)</strong> y formulamos <strong>Anuncio Expreso de Recurso de Compulsa (Arts. 279 y 280 CPC)</strong> para ante la Sala Social y Administrativa.
+  </p>
+
+  <!-- PETITORIO SIMÉTRICO (PRIMERO AL SEXTO) -->
+  <div class="titulo-bloque">
+    POR TANTO (PETITORIO SIMÉTRICO, BALANCEADO Y EJECUTABLE — ART. 210 LEY N° 439):
+  </div>
+
+  <p>
+    En mérito a los fundamentos de hecho y de derecho expuestos y a las normas constitucionales, laborales, comerciales y procesales invocadas, solicitamos respetuosamente a su Autoridad dictar <strong>Auto Interlocutorio expreso, numerado en el Libro de Tomas de Razón con el NUREJ íntegro 10209417, motivado y congruente</strong>, disponiendo:
+  </p>
+
+  <p class="petitorio-punto">
+    <strong>PRIMERO (APERSONAMIENTO DE «VASER LIPO CENTER S.R.L.» Y CORRECCIÓN DE REPRESENTACIÓN).—</strong> Al amparo de los Artículos 110 y 120 <em>in fine</em> del Código Procesal del Trabajo, <strong>TENER POR LEGALMENTE APERSONADO AL LIC. MARVIN GILMAR MEDRANO CHAMOSO (C.I. N° 12740296)</strong> en representación exclusiva de la sociedad demandada <strong>VASER LIPO CENTER S.R.L.</strong> (Matrícula SEPREC y NIT N° 183728027, Poder N° 224/2026 QR F37moRvsfJC2 y Certificado SEPREC N° 1176350/2026 QR GX5X12Y891), dejando sin efecto el proveído de 04/11/2026 y rectificando el asiento de la Carátula Oficial conforme al Artículo 195 del Código de Comercio, al Auto Supremo N° 327 de 14/06/2019 y al Auto de Vista Firme N° 131/2026.
+  </p>
+
+  <p class="petitorio-punto">
+    <strong>SEGUNDO (SANEAMIENTO REGISTRAL Y CERTIFICACIÓN DEL LIBRO DE TOMAS DE RAZÓN).—</strong> En vía de saneamiento procesal (Art. 17.I Ley N° 025 y Art. 226.III CPC), subsanar el código truncado <code>NUREJ: 10</code> y la numeración omitida en el Auto N° 638 y proveídos precedentes; y, revocando el Punto CUARTO del Auto N° 639 en cumplimiento vinculante de las <strong>SCP 0018/2018-S4 y SCP 0300/2020-S4</strong>, ordenar que por Secretaría se expida en 24 horas <strong>Certificación del Libro de Tomas de Razón</strong> sobre los cuatro Autos emitidos sin número (26/08/2026 [dos autos], 28/10/2026 y 10/11/2026).
+  </p>
+
+  <p class="petitorio-punto">
+    <strong>TERCERO (VALORACIÓN DE CONFESIÓN JUDICIAL E IMPROCEDENCIA DE CONFESIÓN PRESUNTA).—</strong> Tener presente con valor de confesión judicial plena (Art. 157.III CPC) la inexistencia de declaración testifical el 15/10/2026 y el impedimento legítimo de fuerza mayor derivado de los dos mandamientos de apremio librados el mismo viernes 16/10/2026 en los procesos conexos NUREJ 10169733 y NUREJ 10172236 / 10172230, declarando improcedente toda presunción de confesión provocada contra el socio cuotista (Arts. 113.I y 159.I CPC).
+  </p>
+
+  <p class="petitorio-punto">
+    <strong>CUARTO (RESOLUCIÓN DEL CARGO SIREJ N° 18563088, REVOCATORIA DE MULTA Y SUSPENSIÓN POR FALTA DE EJECUTORIA).—</strong> Resolviendo por vencimiento de plazos el memorial de 17/11/2026 (Cargo SIREJ N° 18563088), <strong>REVOCAR Y DEJAR SIN EFECTO EL PUNTO SEXTO DEL AUTO N° 639 DE 13/11/2026</strong> que impuso la multa de Bs. 1.000, declarando expresamente <strong>SUSPENDIDA E INEXIGIBLE</strong> la conminatoria de pago de tres (3) días por falta de ejecutoria conforme a los Artículos 216 y 398 de la Ley N° 439.
+  </p>
+
+  <p class="petitorio-punto">
+    <strong>QUINTO (CONCESIÓN ACUMULADA DE LAS SEIS APELACIONES EN EFECTO DEVOLUTIVO INMEDIATO Y ELEVACIÓN DE COMPULSA EN 24 HORAS).—</strong> <strong>a)</strong> En observancia del Artículo 130 del CPT y de los Artículos 259 numeral 2, 260 Parágrafos I y II y 322 de la Ley N° 439, <strong>CONCEDER DE MANERA ACUMULADA Y UNIFICADA EN EL EFECTO DEVOLUTIVO INMEDIATO LAS SEIS (6) APELACIONES INDIVIDUALIZADAS EN EL CAPÍTULO V</strong> en un solo Testimonio íntegro para ante la Sala Social y Administrativa de Chuquisaca; y <strong>b)</strong> Ordenar que por Secretaría se cumpla en el plazo fatal de <strong>veinticuatro (24) horas</strong> el mandato firme de la página 2 del Auto s/n de 10/11/2026, remitiendo al Tribunal Superior el cuaderno de <strong>Recurso de Compulsa</strong> (Arts. 279 y 281.I-II CPC).
+  </p>
+
+  <p class="petitorio-punto">
+    <strong>SEXTO (TRASLADO DE EXCEPCIONES PERENTORIAS, ENTREGA DE OFICIOS Y RECURSOS EN SUBSIDIO).—</strong> <strong>a)</strong> Correr en traslado las cuatro Excepciones Perentorias de 10/11/2026 asumidas por <strong>VASER LIPO CENTER S.R.L.</strong> (Arts. 127 inc. b y 133 CPT) y ordenar por Secretaría la entrega en el día de los oficios al SIMES/SEDES, SIN Chuquisaca, Juzgado 4° del Trabajo (NUREJ 10110331) y Juzgado 3° de Familia (NUREJ 10121458); y <strong>b)</strong> En subsidio, ante cualquier negativa o nueva aplicación del efecto diferido, tener por interpuesto <strong>Recurso de Reposición con Alternativa de Apelación Devolutiva</strong> y por anunciado el <strong>Recurso de Compulsa (Arts. 279 y 280 CPC)</strong>.
+  </p>
+
+  <!-- OTROSÍES CONCISOS, NARRATIVOS Y COMPLETOS CON LEYES BOLIVIANAS -->
+  <div class="titulo-bloque">
+    OTROSÍES DE LEY Y BLINDAJE DOCUMENTAL-TELEMÁTICO.—
+  </div>
+
+  <p class="otrosi-bloque">
+    <strong>OTROSÍ 1° (ACOMPAÑA Y RATIFICA LEGAJO PROBATORIO EXPLICADO BAJO VERDAD MATERIAL — ART. 180.I CPE, ARTS. 147 Y 148 LEY N° 439 Y ARTS. 1287 Y 1289 CÓDIGO CIVIL).—</strong> A efectos de su constancia en el cargo de recepción y su inclusión obligatoria en los cuadernos de Apelación Devolutiva y Compulsa, adjuntamos y ratificamos con explicación individualizada de su alcance probatorio:
+  </p>
+  <ol class="lista-cuerpo">
+    <li><strong>Anexo 1 (Existencia y Representación Vigente en SEPREC):</strong> Certificado Oficial de Actualización de Matrícula SEPREC N° 1176350/2026 de 22/09/2026 (Código QR GX5X12Y891, vigente al 31/05/2027), que acredita la personalidad jurídica autónoma de VASER LIPO CENTER S.R.L. (NIT 183728027) y la titularidad representativa exclusiva del Lic. Marvin Gilmar Medrano Chamoso.</li>
+    <li><strong>Anexo 2 (Revocatoria Total de Poderes Anteriores y Nuevo Mandato General):</strong> Testimonio de Escritura Pública N° 224/2026 de 08/09/2026 (Notaría de Fe Pública N° 11 de Sucre, Código QR DIRNOPLU F37moRvsfJC2), que ejecuta la revocatoria total del antiguo Poder N° 674/2011 y confiere facultades procesales plenas al actual representante legal.</li>
+    <li><strong>Anexo 3 (Tracto de Cese Administrativo desde Abril de 2019):</strong> Segundo Traslado de la Revocatoria de Poder N° 173/2022 de 15/06/2022 (Notaría N° 2) y Testimonio de Poder Especial N° 149/2019 de 24/04/2019 con Certificado SEPREC N° 1063112/2026 (QR P06LR4CPOY, cursante de fs. 25 a 32), que demuestran que el Dr. Ignacio Pastor Tapia Vargas cesó irrevocablemente en la administración hace más de siete años.</li>
+    <li><strong>Anexo 4 (Preexistencia Societaria desde 2011 y Régimen Sanitario):</strong> Escritura Pública de Constitución N° 653/2011 de 13/04/2011, Escrituras Públicas N° 1.820/2012 y N° 280/2019 y Resolución Administrativa SEDES-CH N° 2/2025, que prueban que la sociedad operaba legalmente cuatro años y ocho meses antes de diciembre de 2015.</li>
+    <li><strong>Anexo 5 (Cosa Juzgada Social y Familiar):</strong> Copia del Auto de Vista Firme N° 131/2026 de 02/09/2026 dictado por la Sala Social y Administrativa de Chuquisaca (NUREJ 10140091) sobre separación patrimonial del socio cuotista (Art. 195 C.Com.), y Sentencia de Divorcio N° 32/2022 / Auto de Vista SFNA N° 51/2025 (NUREJ 10121458) sobre ganancialidad paritaria al 50%.</li>
+    <li><strong>Anexo 6 (Confesión Jurada Trasladada y Pago de Comisiones del 3%):</strong> Antecedentes del Acta de Declaración Jurada prestada por Carla Valeria Loayza Reyes Ortiz ante el Juzgado 4° del Trabajo (NUREJ 10110331) y Cuaderno de Pagos Operativos Quirúrgicos, que acreditan el régimen civil de comisiones por cirugía bajo la Ley N° 3131 y el Art. 732 del Código Civil.</li>
+    <li><strong>Anexo 7 (Prueba de Contradicción de Carátula, Emboscada de Apremios y Resoluciones Recurridas):</strong> Reproducción de la Carátula Oficial del NUREJ 10209417, de los Autos de Apremio de 16/10/2026 en los procesos NUREJ 10169733 y NUREJ 10172236 / 10172230, de los Autos N° 638 y N° 639 de 13/11/2026 y del memorial recepcionado el 17/11/2026 bajo Cargo SIREJ N° 18563088.</li>
+  </ol>
+
+  <p class="otrosi-bloque">
+    <strong>OTROSÍ 2° (VERIFICACIÓN ÓPTICA DE CÓDIGOS QR EN TRES SEGUNDOS Y VERDAD MATERIAL — ART. 180.I CPE, ART. 78.I LEY N° 164, LEY N° 1398 Y ART. 148.III LEY N° 439).—</strong> En aplicación del principio constitucional de Verdad Material (Art. 180.I CPE, Art. 30 num. 11 de la Ley N° 025, SC 0427/2010-R y SCP 1662/2012) y de la plena fe probatoria de los documentos electrónicos estatales provistos de firma digital y código QR (Art. 78.I de la Ley N° 164, Ley N° 483 y Art. 148.III del CPC), solicitamos constatar por lectura óptica inmediata los códigos QR oficiales <strong>GX5X12Y891</strong> (SEPREC), <strong>F37moRvsfJC2</strong> (DIRNOPLU/SINPLU) y <strong>P06LR4CPOY</strong> sin exigir fotocopias legalizadas redundantes.
+  </p>
+
+  <p class="otrosi-bloque">
+    <strong>OTROSÍ 3° (SEÑALAMIENTO DE PIEZAS PARA TESTIMONIO DEVOLUTIVO Y FRANQUEO DE COPIAS LEGALIZADAS — ART. 130 CPT, ART. 259 NUM. 2 LEY N° 439 Y ART. 94.I LEY N° 025).—</strong> Para la formación inmediata y sin mutilación del Testimonio de Apelación en Efecto Devolutivo y la integración del Cuaderno de Compulsa, señalamos la totalidad de obrados desde fs. 1 hasta el auto que resuelva el presente memorial con inclusión íntegra de nuestros legajos probatorios, protestando proveer los recaudos de ley en el acto mismo de su notificación y solicitando se franqueen en 24 horas fotocopias legalizadas de los Autos N° 638 y 639, del Cargo SIREJ N° 18563088, de este escrito y de su resolución.
+  </p>
+
+  <p class="otrosi-bloque">
+    <strong>OTROSÍ 4° (DOMICILIO PROCESAL FÍSICO Y NOTIFICACIÓN TELEMÁTICA OBLIGATORIA VÍA WHATSAPP Y CIUDADANÍA DIGITAL — ARTS. 82 Y 83.II LEY N° 439, LEY N° 164 Y LEY N° 1080).—</strong> Señalamos domicilio procesal físico en <strong>Avenida Colón N° 526, Planta Baja, Oficina N° 1 (Edificio Vaser Lipo Center), Zona Central de Sucre</strong>, y constituimos como Domicilio Telemático Principal y Obligatorio en tiempo real (Ley N° 164, Ley N° 1080, Arts. 82 y 83.II de la Ley N° 439, SCP 0318/2019-S2 y SCP 0657/2019-S2) el <strong>WhatsApp oficial +591 69674560</strong>, la <strong>Ciudadanía Digital vinculada a las C.I. N° 12740296 y N° 1115682 CH.</strong>, el <strong>Buzón Judicial Hermes / SIREJ Web</strong> bajo el registro íntegro NUREJ 10209417 y los correos electrónicos <code>drtapiavargas@gmail.com</code> y <code>drtvceo@gmail.com</code>, autorizando al Representante Legal Lic. Marvin Gilmar Medrano Chamoso y al Sr. Iván Luna Arias (C.I. N° 5632989 CH.) el recojo de oficios, certificaciones y testimonios en Secretaría.
+  </p>
+
+  <p class="otrosi-bloque">
+    <strong>OTROSÍ 5° (HONORARIOS PROFESIONALES — LEY N° 387).—</strong> El patrocinio letrado se sujeta al Arancel Mínimo vigente del Ilustre Colegio de Abogados de Chuquisaca conforme a la Ley N° 387 del Ejercicio de la Abogacía.
+  </p>
+
+  <div class="bloque-cierre-firmas">
+    <p style="margin-top: 12pt; margin-bottom: 4pt;">Será Estricta Justicia.</p>
+    <p style="text-align: right; margin-bottom: 6pt;"><strong>Sucre, 23 de noviembre de 2026.</strong></p>
+
+    <div class="linea-firma">
+      <strong>MARVIN GILMAR MEDRANO CHAMOSO — C.I. N° 12740296</strong><br>
+      REPRESENTANTE LEGAL TITULAR VIGENTE — VASER LIPO CENTER S.R.L.<br>
+      (Matrícula SEPREC y NIT N° 183728027 · QR SEPREC GX5X12Y891 · QR SINPLU F37moRvsfJC2)
+    </div>
+
+    <div class="linea-firma">
+      <strong>DR. IGNACIO PASTOR TAPIA VARGAS — C.I. N° 1115682 CH. · Mat. Prof. N° T-677</strong><br>
+      Socio Cuotista No Administrador (Por Derecho Propio con Reserva Expresa de Velo Societario, Art. 251 CPC y Art. 195 C.Com.)
+    </div>
+
+    <div class="linea-firma">
+      <strong>DR. JULIO CÉSAR SAAVEDRA GONZALES — MATRÍCULA RPA N° 5571820JCSG (HABILITADO · ICACH N° 4582)</strong><br>
+      Abogado Patrocinante, Recurrente por Derecho Propio (Ley N° 387) y Presidente del Consorcio Legal («ELEUSIS ÍCONO» Y «PANACEA ÍCONO»)
+    </div>
+  </div>
+
+</body>
+</html>

@@ -15,6 +15,14 @@
     {
       "name": "📂 Colab_General_Fernanda",
       "path": "/Users/kuchimac/Mi unidad/Colab Notebooks/05_COLAB_NOTEBOOKS_GENERAL"
+    },
+    {
+      "name": "98 · SKILLS, PLUGINS Y CONECTORES FORENSES",
+      "path": "./00_SKILLS_Y_CONECTORES_FORENSES"
+    },
+    {
+      "name": "99 · CARPETA ROJA IMPRESIÓN A4 ESCRITORIO",
+      "path": "/Users/kuchimac/Desktop/PARA IMPRIMIR LOS DOCUMENTOS"
     }
   ],
   "settings": {
@@ -29,8 +37,59 @@
       "**/.ipynb_checkpoints": true
     },
     "workbench.editorAssociations": {
+      "*.pdf": "pdf.preview",
+      "*.PDF": "pdf.preview",
+      "*.heic": "despacho.heicViewer",
+      "*.HEIC": "despacho.heicViewer",
+      "*.heif": "despacho.heicViewer",
+      "*.HEIF": "despacho.heicViewer",
+      "*.docx": "cweijan.officeViewer",
+      "*.DOCX": "cweijan.officeViewer",
+      "*.doc": "cweijan.officeViewer",
+      "*.xlsx": "cweijan.officeViewer",
+      "*.XLSX": "cweijan.officeViewer",
+      "*.xls": "cweijan.officeViewer",
+      "*.pptx": "cweijan.officeViewer",
+      "*.PPTX": "cweijan.officeViewer",
+      "*.gdoc": "despacho.gdocViewer",
+      "*.gsheet": "despacho.gdocViewer",
+      "*.gslides": "despacho.gdocViewer",
       "*.ipynb": "jupyter-notebook",
-      "*.md": "default"
-    }
+      "*.md": "default",
+      "*.csv": "default",
+      "*cabina_ava.html": "despacho.avaPortal",
+      "*.html": "default"
+    },
+    "search.exclude": {
+      "**/00_SKILLS_Y_CONECTORES_FORENSES/**": true,
+      "**/01_Cuaderno_Enlaces_Clasificados/**": true
+    },
+    "files.watcherExclude": {
+      "**/01_Cuaderno_Enlaces_Clasificados/**": true,
+      "**/00_SKILLS_Y_CONECTORES_FORENSES/**": true,
+      "**/*.pdf": true,
+      "**/*.jpg": true,
+      "**/*.jpeg": true,
+      "**/*.png": true,
+      "**/*.mp4": true,
+      "**/*.m4a": true
+    },
+    "editor.wordWrap": "on",
+    "workbench.editor.enablePreview": false,
+    "pdf-preview.default.sidebar": true,
+    "pdf-preview.default.scale": "page-width",
+    "pdf-preview.default.cursor": "select",
+    "notebook.output.wordWrap": true
+  },
+  "extensions": {
+    "recommendations": [
+      "tomoki1207.pdf",
+      "cweijan.vscode-office",
+      "despacho.visor-expedientes",
+      "google.colab",
+      "ms-toolsai.jupyter",
+      "ms-python.python",
+      "ms-ceintl.vscode-language-pack-es"
+    ]
   }
 }
